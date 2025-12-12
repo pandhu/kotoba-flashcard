@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "kanji": "日",
+    "kana": "にち",
+    "meaning": "day",
+    "n_level": 5,
+    "jap_sentence": "今日は良い日です。",
+    "eng_sentence": "Today is a good day.",
+    "image_url": "https://joyofjapanese.com/wp-content/uploads/2025/01/Flashcards-for-learning-Japanese.png"
+  },
+  {
+    "id": 2,
+    "kanji": "月",
+    "kana": "つき",
+    "meaning": "moon",
+    "n_level": 5,
+    "jap_sentence": "月が綺麗ですね。",
+    "eng_sentence": "The moon is beautiful, isn't it?",
+    "image_url": "https://joyofjapanese.com/wp-content/uploads/2025/01/Flashcards-for-learning-Japanese.png"
+  },
+  {
+    "id": 3,
+    "kanji": "山",
+    "kana": "やま",
+    "meaning": "mountain",
+    "n_level": 5,
+    "jap_sentence": "山に登るのが好きです。",
+    "eng_sentence": "I like climbing mountains.",
+    "image_url": "https://joyofjapanese.com/wp-content/uploads/2025/01/Flashcards-for-learning-Japanese.png"
+  },
+  {
+    "id": 4,
+    "kanji": "川",
+    "kana": "かわ",
+    "meaning": "river",
+    "n_level": 5,
+    "jap_sentence": "川の水は冷たい。",
+    "eng_sentence": "The river water is cold.",
+    "image_url": "https://joyofjapanese.com/wp-content/uploads/2025/01/Flashcards-for-learning-Japanese.png"
+  },
+  {
+    "id": 5,
+    "kanji": "花",
+    "kana": "はな",
+    "meaning": "flower",
+    "n_level": 5,
+    "jap_sentence": "花が咲いています。",
+    "eng_sentence": "The flowers are blooming.",
+    "image_url": "https://joyofjapanese.com/wp-content/uploads/2025/01/Flashcards-for-learning-Japanese.png"
+  },
+  {
+    "id": 6,
+    "kanji": "木",
+    "kana": "き",
+    "meaning": "tree",
+    "n_level": 5,
+    "jap_sentence": "木陰で休みましょう。",
+    "eng_sentence": "Let's rest in the shade of the tree.",
+    "image_url": "https://joyofjapanese.com/wp-content/uploads/2025/01/Flashcards-for-learning-Japanese.png"
+  },
+  {
+    "id": 7,
+    "kanji": "空",
+    "kana": "そら",
+    "meaning": "sky",
+    "n_level": 5,
+    "jap_sentence": "空は青いです。",
+    "eng_sentence": "The sky is blue."
+  },
+  {
+    "id": 8,
+    "kanji": "海",
+    "kana": "うみ",
+    "meaning": "sea",
+    "n_level": 5,
+    "jap_sentence": "海で泳ぎたい。",
+    "eng_sentence": "I want to swim in the sea."
+  }
+]
+
